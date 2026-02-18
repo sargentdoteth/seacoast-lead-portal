@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead Portal - Contractor Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .stat-card h3 {
+            font-size: 14px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+        }
+        .stat-card .value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .leads-section {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+        .leads-section h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .lead-card {
+            border-left: 4px solid #667eea;
+            background: #f8f9fa;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+        .lead-card h4 {
+            color: #667eea;
+            margin-bottom: 8px;
+        }
+        .lead-meta {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #666;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .badge-new {
+            background: #d4edda;
+            color: #155724;
+        }
+        .badge-claimed {
+            background: #fff3cd;
+            color: #856404;
+        }
+        .badge-closed {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+        .subscription-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .subscription-box h2 {
+            margin-bottom: 20px;
+        }
+        .price {
+            font-size: 48px;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .price-period {
+            font-size: 18px;
+            color: #666;
+        }
+        .features {
+            list-style: none;
+            margin: 25px 0;
+        }
+        .features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .features li:before {
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #666;
+        }
+        .empty-state-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏗️ Lead Portal</h1>
+            <p>Exclusive building permit leads for your trade</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>New Leads This Month</h3>
+                <div class="value">12</div>
+            </div>
+            <div class="stat-card">
+                <h3>Total Value</h3>
+                <div class="value">$284K</div>
+            </div>
+            <div class="stat-card">
+                <h3>Avg Project Size</h3>
+                <div class="value">$23K</div>
+            </div>
+            <div class="stat-card">
+                <h3>Conversion Rate</h3>
+                <div class="value">34%</div>
+            </div>
+        </div>
+
+        <div class="leads-section">
+            <h2>🔥 New Leads (Last 7 Days)</h2>
+            
+            <div class="lead-card">
+                <span class="badge badge-new">NEW</span>
+                <h4>$75,000 Restaurant Build-Out</h4>
+                <p>Commercial kitchen installation, grease trap, exhaust hood at 15 Market Street, Portsmouth</p>
+                <div class="lead-meta">
+                    <span>📍 Portsmouth</span>
+                    <span>🏢 General Contracting</span>
+                    <span>📅 Posted 2 days ago</span>
+                    <span>💰 $75,000</span>
+                </div>
+            </div>
+
+            <div class="lead-card">
+                <span class="badge badge-new">NEW</span>
+                <h4>$35,000 Kitchen Remodel</h4>
+                <p>Full kitchen renovation including plumbing, electrical, and cabinetry at 42 Maple Street, Portsmouth</p>
+                <div class="lead-meta">
+                    <span>📍 Portsmouth</span>
+                    <span>🏢 General Contracting</span>
+                    <span>📅 Posted 3 days ago</span>
+                    <span>💰 $35,000</span>
+                </div>
+            </div>
+
+            <div class="lead-card">
+                <span class="badge badge-claimed">CLAIMED</span>
+                <h4>$22,000 Bathroom Renovation</h4>
+                <p>Full bathroom remodel with plumbing fixtures and tile work at 23 College Road, Durham</p>
+                <div class="lead-meta">
+                    <span>📍 Durham</span>
+                    <span>🔧 Plumbing</span>
+                    <span>📅 Posted 5 days ago</span>
+                    <span>💰 $22,000</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="subscription-box">
+            <h2>💳 Your Subscription</h2>
+            <div class="price">$200<span class="price-period">/month</span></div>
+            <p style="margin-top: 10px; color: #666;">Portsmouth General Contracting - Tier 1</p>
+            
+            <ul class="features">
+                <li>Unlimited permit alerts in Portsmouth</li>
+                <li>Same-day lead delivery via email & SMS</li>
+                <li>Exclusive rights - 1 contractor per town</li>
+                <li>Direct contact info for property owners</li>
+                <li>Cancel anytime - no contracts</li>
+            </ul>
+            
+            <button class="btn">Manage Subscription</button>
+        </div>
+    </div>
+</body>
+</html>

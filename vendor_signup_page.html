@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Exclusive Permit Leads - NH Seacoast Contractors</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #555;
+        }
+        input, select {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        input:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        .price-preview {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+            text-align: center;
+        }
+        .price {
+            font-size: 48px;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .price-period {
+            font-size: 18px;
+            color: #666;
+        }
+        .features {
+            list-style: none;
+            margin: 25px 0;
+            text-align: left;
+        }
+        .features li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #28a745;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+        .guarantee {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+            font-size: 14px;
+        }
+        .testimonial {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            font-style: italic;
+        }
+        .testimonial-author {
+            margin-top: 10px;
+            font-weight: 600;
+            color: #667eea;
+            font-style: normal;
+        }
+        .hidden {
+            display: none;
+        }
+        #success-message {
+            text-align: center;
+            padding: 40px;
+        }
+        #success-message h2 {
+            color: #28a745;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card" id="signup-form">
+            <h1>🔥 Get Exclusive Permit Leads</h1>
+            <p class="subtitle">Building permits delivered to your inbox same-day</p>
+            
+            <form id="vendor-signup">
+                <div class="form-group">
+                    <label for="business_name">Business Name</label>
+                    <input type="text" id="business_name" name="business_name" required 
+                           placeholder="e.g., Portsmouth Plumbing Co">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required
+                           placeholder="you@yourbusiness.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required
+                           placeholder="(603) 555-1234">
+                </div>
+                
+                <div class="form-group">
+                    <label for="town">Your Primary Town</label>
+                    <select id="town" name="town" required>
+                        <option value="">Select your town...</option>
+                        <option value="portsmouth">Portsmouth</option>
+                        <option value="dover">Dover</option>
+                        <option value="durham">Durham</option>
+                        <option value="exeter">Exeter</option>
+                        <option value="rye">Rye</option>
+                        <option value="rochester">Rochester</option>
+                        <option value="hampton">Hampton</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="trade">Your Trade</label>
+                    <select id="trade" name="trade" required>
+                        <option value="">Select your trade...</option>
+                        <option value="plumbing">Plumber</option>
+                        <option value="electrical">Electrician</option>
+                        <option value="hvac">HVAC Contractor</option>
+                        <option value="general_contracting">General Contractor</option>
+                        <option value="handyman">Handyman</option>
+                    </select>
+                </div>
+                
+                <div class="price-preview">
+                    <div class="price" id="price-display">$200<span class="price-period">/month</span></div>
+                    <p style="color: #666; margin-top: 10px;">Cancel anytime • No contracts</p>
+                </div>
+                
+                <ul class="features">
+                    <li>Instant permit alerts via email & SMS</li>
+                    <li>Exclusive rights - 1 contractor per town</li>
+                    <li>Average project value: $15K-$75K</li>
+                    <li>Direct contact info for property owners</li>
+                    <li>7-day money-back guarantee</li>
+                </ul>
+                
+                <button type="submit" class="btn">Start Getting Leads</button>
+                
+                <p class="guarantee">
+                    🔒 Secure payment via Stripe • Cancel anytime
+                </p>
+            </form>
+            
+            <div class="testimonial">
+                "Got 3 leads in my first week. Closed a $42K kitchen remodel from the first one. Paid for the whole year in one job."
+                <div class="testimonial-author">— Mike S., Portsmouth General Contractor</div>
+            </div>
+        </div>
+        
+        <div class="card hidden" id="success-message">
+            <h2>✅ You're All Set!</h2>
+            <p style="font-size: 18px; margin-bottom: 20px;">
+                Check your email for next steps to complete your subscription.
+            </p>
+            <p style="color: #666;">
+                Questions? Call or text Sam at (603) 575-7333
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Dynamic pricing
+        const pricing = {
+            'portsmouth': { 'plumbing': 250, 'electrical': 250, 'hvac': 250, 'general_contracting': 375, 'handyman': 187 },
+            'dover': { 'plumbing': 200, 'electrical': 200, 'hvac': 200, 'general_contracting': 300, 'handyman': 150 },
+            'durham': { 'plumbing': 200, 'electrical': 200, 'hvac': 200, 'general_contracting': 300, 'handyman': 150 },
+            'exeter': { 'plumbing': 200, 'electrical': 200, 'hvac': 200, 'general_contracting': 300, 'handyman': 150 },
+            'rochester': { 'plumbing': 175, 'electrical': 175, 'hvac': 175, 'general_contracting': 262, 'handyman': 131 },
+        };
+        
+        function updatePrice() {
+            const town = document.getElementById('town').value;
+            const trade = document.getElementById('trade').value;
+            
+            if (town && trade && pricing[town] && pricing[town][trade]) {
+                document.getElementById('price-display').innerHTML = 
+                    `$${pricing[town][trade]}<span class="price-period">/month</span>`;
+            }
+        }
+        
+        document.getElementById('town').addEventListener('change', updatePrice);
+        document.getElementById('trade').addEventListener('change', updatePrice);
+        
+        // Form submission
+        document.getElementById('vendor-signup').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // In production, this would submit to your backend
+            // and create a Stripe checkout session
+            
+            document.getElementById('signup-form').classList.add('hidden');
+            document.getElementById('success-message').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
